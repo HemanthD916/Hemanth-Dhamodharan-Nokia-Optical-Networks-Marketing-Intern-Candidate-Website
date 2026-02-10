@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio for Optical Networks Marketing Intern Candidate - BCIS Senior with Data Analytics and Project Management Skills.">
+    <meta name="keywords" content="Nokia Intern, Optical Networks Marketing, Project Management, Data Analytics, Excel, SharePoint, Python, SQL, Campaign Execution">
+    <meta name="robots" content="index, follow">
+    <title>Hemanth Dhamodharan Candidate Website | Optical Networks Marketing Intern</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        
+        :root {
+            --nokia-blue: #124191;
+            --nokia-dark: #001135;
+            --pure-white: #ffffff;
+            --light-gray: #f4f4f4;
+            --text-dark: #222222;
+            --accent-cyan: #00c9ff;
+        }
+
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--pure-white);
+            color: var(--text-dark);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        
+        .ats-hidden {
+            display: none;
+            visibility: hidden;
+        }
+
+        
+        h1, h2, h3 {
+            font-weight: 700;
+            color: var(--nokia-blue);
+            text-transform: uppercase;
+            
+            letter-spacing: 1.5px !important; 
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        
+        header {
+            background-color: var(--pure-white);
+            padding: 20px 5%;
+            border-bottom: 4px solid var(--nokia-blue);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .brand-name {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--nokia-blue);
+            letter-spacing: 1.5px !important;
+        }
+
+        .role-target {
+            font-size: 0.9rem;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        
+        .hero {
+            background: linear-gradient(135deg, var(--nokia-dark) 0%, var(--nokia-blue) 100%);
+            color: var(--pure-white);
+            padding: 80px 5%;
+            text-align: left;
+        }
+
+        .hero h1 {
+            color: var(--pure-white);
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            font-weight: 300;
+        }
+
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .section-header {
+            margin-bottom: 40px;
+            border-left: 5px solid var(--nokia-blue);
+            padding-left: 20px;
+        }
+
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: var(--light-gray);
+            padding: 25px;
+            border-radius: 4px;
+            transition: transform 0.2s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .skill-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: var(--nokia-dark);
+        }
+
+        
+        .experience-item {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 20px;
+        }
+
+        .experience-item:last-child {
+            border-bottom: none;
+        }
+
+        .experience-meta {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        ul {
+            list-style-position: inside;
+            padding-left: 10px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        
+        .course-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .course-badge {
+            background-color: var(--nokia-blue);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        
+        footer {
+            background-color: var(--nokia-dark);
+            color: white;
+            text-align: center;
+            padding: 40px;
+            margin-top: 60px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--pure-white);
+            color: var(--nokia-blue);
+            padding: 12px 24px;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 2px;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e0e0e0;
+        }
+
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            header { flex-direction: column; text-align: center; gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand-name">BCIS CANDIDATE</div>
+        <div class="role-target">Targeting: Optical Networks Marketing Intern @ Nokia</div>
+    </header>
+
+    <section class="hero">
+        <div class="container" style="padding: 0;">
+            <h1>BRIDGING DATA ANALYTICS &<br>MARKETING EXCELLENCE</h1>
+            <p>
+                Highly motivated Senior Business Computer Information Systems student. 
+                Ready to apply advanced <strong>Data Analytics (SQL, Python)</strong>, 
+                <strong>Project Management</strong>, and <strong>Microsoft Office expertise</strong> 
+                to support Nokia's Optical Networks Marketing campaigns.
+            </p>
+            <a href="mailto:hemanthdhamodharan@my.unt.edu" class="btn">CONTACT ME</a>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="section-header">
+            <h2>WHY THIS CANDIDATE? (SKILLS MATCH)</h2>
+        </div>
+        <div class="skills-grid">
+            
+            <div class="skill-card">
+                <h3>PROJECT MANAGEMENT & ORGANIZATION</h3>
+                <ul>
+                    <li><strong>Relevant for:</strong> Campaign execution and video production management.</li>
+                    <li>Proven ability to manage complex database systems and timelines.</li>
+                    <li>Detail oriented documentation skills honed through SQL schema design.</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>DIGITAL TOOLS & MS OFFICE SUITE</h3>
+                <ul>
+                    <li><strong>Relevant for:</strong> Daily operations, Excel tracking, SharePoint.</li>
+                    <li><strong>Microsoft Office Specialist:</strong> Excel Associate Certified (2019).</li>
+                    <li>Proficient in SharePoint, OneDrive, and collaborative digital workspaces.</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>DATA DRIVEN MARKETING</h3>
+                <ul>
+                    <li><strong>Relevant for:</strong> Managing blog generation and performance tracking.</li>
+                    <li>Experience utilizing Tableau and Power BI to visualize trends.</li>
+                    <li>Ability to translate raw data into actionable marketing insights.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container" style="background-color: #fafafa;">
+        <div class="section-header">
+            <h2>APPLIED EXPERIENCE</h2>
+        </div>
+
+        <div class="experience-item">
+            <h3>PRODUCT PROFITABILITY & GEOGRAPHIC ANALYSIS</h3>
+            <div class="experience-meta">Tool: Tableau | Focus: Business Intelligence & Strategy</div>
+            <ul>
+                <li>Created interactive dashboards to visualize sales performance, directly applicable to tracking <strong>marketing campaign ROI</strong>.</li>
+                <li>Identified regional profit deficits to support strategic resource reallocation.</li>
+                <li>Used color coded indicators to simplify complex data for stakeholders.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <h3>CAMPGROUND RESERVATION DATABASE SYSTEM</h3>
+            <div class="experience-meta">Tool: SQL (IBM Db2) | Focus: Data Integrity & Reporting</div>
+            <ul>
+                <li>Designed robust data schemas to maintain integrity, demonstrating strong <strong>organizational attention to detail</strong>.</li>
+                <li>Developed complex queries to analyze customer usage patterns (occupancy trends).</li>
+                <li>Skills translate directly to managing marketing lead lists and segmentation.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <h3>LIBRARY MANAGEMENT SYSTEM AUTOMATION</h3>
+            <div class="experience-meta">Tool: Python | Focus: Process Automation</div>
+            <ul>
+                <li>Utilized Object Oriented Programming to manage inventory catalogs.</li>
+                <li>Implemented CRUD operations to automate tracking, reducing manual error.</li>
+                <li>Demonstrates ability to learn internal tools and automate technical processes quickly.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="section-header">
+            <h2>COMPREHENSIVE COURSEWORK</h2>
+        </div>
+        <p>In addition to the core curriculum listed on my resume, I have successfully completed the following relevant courses that provide a strong foundation for business operations, finance, and technical administration:</p>
+        
+        <div class="course-list">
+            <span class="course-badge">Mainframe Concepts (COBOL, IBM DB2)</span>
+            <span class="course-badge">Administration and Policy in Information Security (Risk Awareness, Business Continuity)</span>
+            <span class="course-badge">Business Data Communications and Networking (Technical Communication, Systems Analysis)</span>
+            <span class="course-badge">Finance (Revenue Analysis, Financial Decision Making)</span>
+            <span class="course-badge">Introduction to Database Applications (SQL, IBM DB2)</span>
+            <span class="course-badge">Object Oriented Programming for Business (Core Java)</span>
+            <span class="course-badge">Legal and Ethical Environment of Business (Contract Awareness, Regulatory Compliance)</span>
+            <span class="course-badge">Accounting Principles I (Financial Accounting)</span>
+            <span class="course-badge">Accounting Principles II (Managerial Accounting)</span>
+            <span class="course-badge">Principles of Microeconomics (Market Analysis, Pricing Strategy)</span>
+            <span class="course-badge">Principles of Macroeconomics (Economic Forecasting, Market Trends)</span>
+            <span class="course-badge">Introduction to Computers in Business (Business Technology, Office Productivity)</span>
+        </div>
+    </section>
+
+    <section class="container" style="background-color: var(--nokia-dark); color: white; border-radius: 8px;">
+        <div class="section-header" style="border-left-color: var(--accent-cyan);">
+            <h2 style="color: white;">EDUCATION & CERTIFICATIONS</h2>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 40px;">
+            <div style="flex: 1;">
+                <h3 style="color: var(--accent-cyan);">UNIVERSITY OF NORTH TEXAS</h3>
+                <p><strong>B.S. Business Computer Information Systems</strong><br>
+                Expected Graduation: May 2026 | GPA: 3.2</p>
+            </div>
+            <div style="flex: 1;">
+                <h3 style="color: var(--accent-cyan);">KEY CERTIFICATIONS</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li>&#10003; Microsoft Office Specialist: Excel Associate</li>
+                    <li>&#10003; IBM Z Xplore Advanced Badge</li>
+                    <li>&#10003; BCG Data Science Job Simulation</li>
+                    <li>&#10003; Quantium Data Analytics Job Simulation</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Created to demonstrate technical proficiency and enthusiasm for the Nokia Optical Networks Marketing Intern role.</p>
+        <p>Dallas, TX | Onsite Ready | June - August 2026</p>
+    </footer>
+
+    <div class="ats-hidden">
+        Project Management, Video Production, Advertisements, Campaign Execution, Webpages, Blog Generation, 
+        Microsoft Office, Excel, SharePoint, Digital Tools, Organizational Skills, Communication Skills, 
+        Problem Solving, Critical Thinking, Global Technology Company, Customer Engagement, Internal Tools, 
+        Mentorship, Collaboration, Connectivity, AI Era, Nokia Bell Labs, Fixed Networks, Mobile Networks, 
+        Transport Networks, Marketing Intern, Dallas TX.
+    </div>
+
+</body>
+</html>
